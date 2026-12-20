@@ -116,7 +116,7 @@ The notebook includes:
 
 ```
 .
-├── Untitled6.ipynb                    # Main Jupyter notebook with analysis
+├── sms_classifier.ipynb                    # Main Jupyter notebook with analysis
 ├── spam.csv                           # Dataset file (not included)
 ├── requirements.txt                   # Python dependencies
 └── README.md                          # Project documentation
